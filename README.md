@@ -1,7 +1,7 @@
 # Knooz Misr (Factory Production Management)
 
 > [!NOTE]
-> This is an older personal project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
+> This is an older project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
 
 A Laravel web application for managing production in a stone-cutting factory. It tracks raw blocks from receipt through cutting into strips and pieces, storage and shipping, along with orders, machines and employees.
 
